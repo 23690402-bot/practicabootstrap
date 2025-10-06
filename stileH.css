@@ -1,0 +1,207 @@
+/* =========================
+   RESETEO GENERAL
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #111;
+    color: #fff;
+}
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+#contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #a59165;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-shadow: 3px 3px #FF0000;
+}
+
+#logo img {
+    width: 150px;
+    height: auto;
+}
+
+#slogan h1 {
+    font-size: 22px;
+    color: #fff;
+}
+
+#slogan h2 {
+    font-size: 16px;
+}
+
+/* =========================
+   NAVBAR (Bootstrap)
+========================= */
+.navbar {
+    border-radius: 10px;
+    margin-bottom: 20px;
+    background: linear-gradient(to top left, rgb(221, 2, 39), orange);
+}
+
+.navbar .nav-link {
+    color: #fff !important;
+    font-weight: bold;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #000 !important;
+    text-decoration: underline;
+}
+
+/* =========================
+   CONTENIDO PRINCIPAL
+========================= */
+section {
+    background-color: #662929;
+    border-radius: 10px;
+    padding: 20px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* Título general */
+section h3 {
+    color: #ff6b00;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   HISTORIA + IMAGEN (col-8 / col-4)
+========================= */
+.historia {
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.imagen-historia img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #ff4500;
+}
+
+/* =========================
+   ASIDE
+========================= */
+aside {
+    background-color: #b20000;
+    border-radius: 10px;
+    padding: 15px;
+    color: #fff;
+}
+
+aside p {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* =========================
+   TABLAS DE PODERES
+========================= */
+section.poderes table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f4f4f4;
+    color: #000;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+section.poderes th,
+section.poderes td {
+    border: 1px solid #000;
+    padding: 10px;
+    text-align: center;
+}
+
+section.poderes th {
+    background-color: #e44d0b;
+    color: white;
+}
+
+section.poderes td {
+    background-color: #000;
+    color: #d13131;
+}
+
+/* =========================
+   CARRUSEL
+========================= */
+.carousel-inner img {
+    border-radius: 15px;
+    box-shadow: 0 0 15px #ff4500;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background-color: #841616;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border: 5px solid #df5959;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #ffae00;
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #logo img {
+        width: 120px;
+    }
+
+    #slogan h1 {
+        font-size: 18px;
+    }
+
+    .historia {
+        text-align: left;
+    }
+
+    .imagen-historia {
+        margin-top: 20px;
+    }
+}
